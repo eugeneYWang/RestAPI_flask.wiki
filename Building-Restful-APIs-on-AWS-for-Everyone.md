@@ -19,7 +19,7 @@ At here, I would like to thank Prof. Tian Jie for allowing me to register a dire
 
 ### If you have any suggestion for me, please leave me an message or create an issue on [the Github repository](https://github.com/eugeneYWang/RestAPI_flask) of this tutorial. 
 
-### If this is useful to you, please <font color =red>like and spread out </font>a link of this article, so this article is more likely seen by someone who need this and I can more opinions about this topic. If you like my works, I might share more tutorials about using AWS EC2.			
+### If this is useful to you, please <font color =red>like and spread out </font>a link of this article, so this article is more likely seen by someone who need this and I can more opinions about this topic. If you like my works, I might share more tutorials about using AWS EC2. Currently, I have interests in GeoServer so the next tutorial might be about publishing geospatial data from AWS EC2.			
 
 ### There are my contact info: [Github](https://github.com/eugeneYWang/RestAPI_flask), [LinkedIn](http://linkedin.com/in/yujie-wang-61a129a0).
 
