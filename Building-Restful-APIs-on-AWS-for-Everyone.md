@@ -15,11 +15,11 @@ At here, I would like to thank Prof. Tian Jie for allowing me to register a dire
 
 ## Words ahead
 
-###Thank you for reading this tutorial. When I read tech tutorials, I wished authors could explain each step as detailed as possible. Therefore, when I wrote this, a lot of details, even how I fixed some bugs I met, were included. I hope the readers can understand how to do it and theories that I understood. Moreover, this is also a archive for a direct study of mine, Yujie Wang, at Clark University. 
+### Thank you for reading this tutorial. When I read tech tutorials, I wished authors could explain each step as detailed as possible. Therefore, when I wrote this, a lot of details, even how I fixed some bugs I met, were included. I hope the readers can understand how to do it and theories that I understood. Moreover, this is also a archive for a direct study of mine, Yujie Wang, at Clark University. 
 
-###If you have any suggestion for me, please leave me an message or create an issue on [the Github repository](https://github.com/eugeneYWang/RestAPI_flask) of this tutorial. 
+### If you have any suggestion for me, please leave me an message or create an issue on [the Github repository](https://github.com/eugeneYWang/RestAPI_flask) of this tutorial. 
 
-###If this is useful to you, please <font color =red>like and spread out </font>a link of this article, so this article is more likely seen by someone who need this and I can more opinions about this topic. If you like my works, I might share more tutorials about using AWS EC2.			
+### If this is useful to you, please <font color =red>like and spread out </font>a link of this article, so this article is more likely seen by someone who need this and I can more opinions about this topic. If you like my works, I might share more tutorials about using AWS EC2.			
 
 ### There are my contact info: [Github](https://github.com/eugeneYWang/RestAPI_flask), [LinkedIn](http://linkedin.com/in/yujie-wang-61a129a0).
 
