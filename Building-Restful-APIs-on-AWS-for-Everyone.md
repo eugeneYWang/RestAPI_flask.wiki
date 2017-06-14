@@ -534,7 +534,6 @@ $ echo "# flask_api_ec2" >> README.md
 $ git add README.md
 $ git commit -m "first commit"
 $ git remote add origin https://github.com/(yourgithubaccount)/(your_github_repo).git     
-//replace the content inside the services 
 $ git push -u origin master
 
 ```
