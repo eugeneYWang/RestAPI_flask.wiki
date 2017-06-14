@@ -89,12 +89,12 @@ Flask is a Python web framework built with a small core and easy-to-extend philo
 
 Flask is considered more Pythonic than Django because Flask web application code is in most cases more explicit. [Reference](http://www.fullstackpython.com/flask.html)
 
-#####Compare Flask to Django
+##### Compare Flask to Django
 1. ***Flask > Django for APIs***. For example, a nested api resource in Flask is @app.route('/users/<string:user_id>/teams/<string:team_id>', methods=['GET', 'POST']) while with Django REST framework this is impossible. (drf-nested-routers helps but breaks unless you use only the most basic Django REST framework features.
 2. 	Will not primarily have dynamic HTML pages. This is the opposite of an API heavy site. Django makes building HTML websites easier.
 3. Need external library to use SQL database. Most people use SQLAlchemy with Flask, which is powerful but not as easy to use as Django's ORM. Complicated SQL queries are a piece of cake with Django's built-in ORM.
 
-#####Summary of the comparison
+##### Summary of the comparison
 Flask is great for developers working on small projects that need a fast way to make a **simple, Python-powered** web site. It powers loads of small one-off tools, or simple web interfaces built over existing APIs. Backend projects that need a simple web interface that is fast to develop and will require little configuration often benefit from Flask on the frontend, like jitviewer which provides a web interface for inspecting PyPy just-in-time compiler logs.
 				
 By far the most popular framework is Django, and the list of sites that use it is impressive. Bitbucket, Pinterest, Instagram, and The Onion use Django for all or part of their sites. For sites that have common requirements, Django chooses very sane defaults and because of this it has become a popular choice for mid- to large-sized web applications.
